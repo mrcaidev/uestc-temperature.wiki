@@ -4,6 +4,6 @@
 
 # 目录
 
-- 检测学生状态
-- 离校学生上报
-- 在校学生上报
+- [检测学生状态](https://github.com/mrcaidev/uestc-temperature/wiki/检测学生状态)
+- [离校学生上报](https://github.com/mrcaidev/uestc-temperature/wiki/离校学生上报)
+- [在校学生上报](https://github.com/mrcaidev/uestc-temperature/wiki/在校学生上报)
