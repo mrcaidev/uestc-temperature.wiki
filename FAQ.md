@@ -1,14 +1,10 @@
-## XX 大学的可以用吗？/ 研究生可以用吗？
-
-目前所有支持的高校都已经列在项目的 README 中；如果同时支持本科生与研究生，也会特别分开标注。
-
-## Max retries exceeded with url: xxx/xxx/xxx
-
-出现该问题，说明程序多次请求学校的站点均未成功。请在 Issue 中及时反馈，我们会增加超时等待时间与重试次数。
-
 ## 我该怎么自定义上传的数据？
 
-请移步 Wiki 中你的学校的详情页面，维护者会提供各站点的功能与各项数据的含义；你可以据此修改数据。
+[API 说明](https://github.com/mrcaidev/uestc-temperature/wiki/API-说明)详细说明了各个站点的功能和 POST 数据的意义，您可以根据说明进行修改。
+
+## Max retries exceeded with url
+
+出现该问题，说明程序多次请求学校的站点均未成功。请及时提交[问题反馈](https://github.com/mrcaidev/uestc-temperature/issues/new?assignees=&labels=&template=bug-report.md)，我们会增加超时等待时间与重试次数。
 
 ## 为什么工作流在 00:30 启动，但 配置中的 `schedule` 写的是 `0 16 * * *`？
 

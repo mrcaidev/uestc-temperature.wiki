@@ -1,9 +1,8 @@
-欢迎来到 Thermoflash 的维基主页！
+欢迎来到 UESTC 自动健康打卡的维基主页！
 
-- 如果你只是想找个打卡程序，那么请阅读 [GitHub Actions 自动化部署教程](https://github.com/mrcaidev/thermoflash/wiki/GitHub-Actions-自动化部署教程)；
-- 如果你想自己玩玩这个程序，那么请阅读[本地私有化部署教程](https://github.com/mrcaidev/thermoflash/wiki/本地私有化部署教程)；
-- 如果你想要参与本项目的开发，那么请阅读[开发指南](https://github.com/mrcaidev/thermoflash/wiki/开发指南)。
+- 如果您只是想找个打卡工具，那么请阅读 [GitHub Actions 自动化部署教程](https://github.com/mrcaidev/uestc-temperature/wiki/GitHub-Actions-自动化部署教程)；
+- 如果您想自己玩玩这个程序，那么请阅读[本地私有化部署教程](https://github.com/mrcaidev/uestc-temperature/wiki/本地私有化部署教程)；
+- 如果您想了解本项目的实现原理，那么请阅读 [API 说明](https://github.com/mrcaidev/uestc-temperature/wiki/API-说明)
+- 如果您有任何疑问，那么请阅读 [FAQ](https://github.com/mrcaidev/uestc-temperature/wiki/FAQ)。
 
-有任何疑问，[FAQ](https://github.com/mrcaidev/thermoflash/wiki/FAQ) 页面也许会给你答案。解决不了的问题，请[提出新的 Issue](https://github.com/mrcaidev/thermoflash/issues/new)。
-
-感谢你的使用与支持！
+感谢您的使用与支持！

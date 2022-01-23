@@ -1,31 +1,3 @@
-本页面适用于电子科技大学本科生，平台为微信小程序：成电智慧学工 -> 疫情防控；请确认学校与平台无误。
-
-## 获取口令
-
-电子科技大学本科生的口令由 2 部分组成，其间以 `#` 隔开。
-
-### 1. 学校代号
-
-用于辨识你是来自电子科技大学的学生。
-
-`uestc`
-
-### 2. Session ID
-
-从“成电智慧学工”公众号的“体温测量通知”进入上报页面，在右上角的“...”中点击复制链接，可以得到如下字样：
-
-    https://jzsz.uestc.edu.cn/epidemic2/sessionId=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx#/pages/epidemic/everyDay/everyDay
-
-复制其中的 sessionId 字段，即 `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx` 字样。这就是口令的第二部分。
-
-### 最终样式
-
-你的口令看起来应该像这样：
-
-    uestc#xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-
-## API 说明
-
 该部分内容适合这些人阅读：
 
 - 想要自定义上报的数据 的 用户
@@ -33,21 +5,21 @@
 
 该章节会对整个过程中请求的站点作出详细说明，以便用户快速入门。
 
-### 1. 检测学生状态
+## 1. 检测学生状态
 
 检测学生当前的状态，包括是否离校、是否已上报。
 
-#### 网址
+### 网址
 
-https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/checkRegisterNew
+    https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/checkRegisterNew
 
-#### 请求
+### 请求
 
 - method: GET
 - cookie: 需要
 - data: 无
 
-#### 响应
+### 响应
 
 ```json5
 {
@@ -64,15 +36,15 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/checkRegisterNew
 }
 ```
 
-### 2. 离校学生上报
+## 2. 离校学生上报
 
 为离校学生上报体温。
 
-#### 网址
+### 网址
 
-https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegister
+    https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegister
 
-#### 请求
+### 请求
 
 - method: POST
 - cookie: 需要
@@ -96,7 +68,7 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegister
 }
 ```
 
-#### 响应
+### 响应
 
 ```json5
 {
@@ -108,15 +80,15 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegister
 }
 ```
 
-### 3. 在校学生上报
+## 3. 在校学生上报
 
 为在校学生上报体温。
 
-#### 网址
+### 网址
 
-https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegisterForReturned
+    https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegisterForReturned
 
-#### 请求
+### 请求
 
 - method: POST
 - cookie: 需要
@@ -133,7 +105,7 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegisterForReturned
 }
 ```
 
-#### 响应
+### 响应
 
 ```json5
 {
@@ -145,15 +117,15 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/monitorRegisterForReturned
 }
 ```
 
-### 4. 生成新 cookie
+## 4. 生成新 Cookie
 
 随机生成一个新的 session ID，该 ID 未与任何账号绑定。
 
-#### 网址
+### 网址
 
-https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/login/checkBind
+    https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/login/checkBind
 
-#### 请求
+### 请求
 
 - method: POST
 - cookie: 不需要
@@ -163,7 +135,7 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/login/checkBind
 {} // 空请求体。
 ```
 
-#### 响应
+### 响应
 
 ```json5
 {
@@ -178,15 +150,15 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/login/checkBind
 }
 ```
 
-### 5. 绑定学生与 cookie
+## 5. 绑定学生与 Cookie
 
 将 session ID 与学生的学号密码绑定起来。
 
-#### 网址
+### 网址
 
-https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/login/bindUserInfo
+    https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/login/bindUserInfo
 
-#### 请求
+### 请求
 
 - method: POST
 - cookie: 需要
@@ -201,7 +173,7 @@ https://jzsz.uestc.edu.cn/wxvacation/api/epidemic/login/bindUserInfo
 
 > 注意：该请求体数据中，密码疑似非明文。目前仍不知道如何上传正确的密码，也并未得到成功的响应。如果你找到了上传正确密码的方法，请务必发起 Issue 或 PR！这个问题一旦解决，该程序就能够实现通过学号密码打卡，而非依托于容易过期的 session ID。这对我们非常重要！
 
-#### 响应
+### 响应
 
 ```json5
 {

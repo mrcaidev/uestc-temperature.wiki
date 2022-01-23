@@ -1,1 +1,0 @@
-- [电子科技大学](https://github.com/mrcaidev/thermoflash/wiki/电子科技大学)

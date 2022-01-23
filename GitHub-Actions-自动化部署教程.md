@@ -1,21 +1,24 @@
-只需要手动配置一次，本项目的工作流就能够在之后每天的 00:30 自动上报体温，无需你执行任何操作。
+## 第一步：获取 Cookie
 
-整个流程分为两步：
-
-## 第一步：获取口令
-
-各高校上报体温的平台不同，那么要实现自动化，需要的信息也显然不同。  
-所以我们需要一个口令（就是一串字符串），来告诉自动化程序：我是哪个学校的，我的基本信息有哪些。
-
-> 无需担心你的信息被泄露：你的口令将会被存储在 GitHub Secrets 中，没有任何人能够看到，包括你自己。
-
-各学校口令的具体获取方法，请见本页右侧边栏中，该学校的详情页面。
-
-欢迎回来，你现在应该已经拿到了一个口令，形如 `学校#信息1#信息2`。
+![](https://s2.loli.net/2022/01/23/2fAQzORceCukFSn.png)
+<p align="center">获取 Cookie 流程</p>
 
 ## 第二步：开启 Action
 
-1. 点击本页面右上角的 Fork，将本仓库复制到自己名下；
-2. 在自己的仓库内，点击 Settings -> Secrets -> New repository secret；
-3. 在 Name 中填入 PASSWORD，在 Value 中填入刚刚获取的口令，然后点击 Add Secret；
-4. 完成后，进入仓库的 Actions 界面。仓库的工作流默认不开启，请手动打开（只要手动打开一次就行）。你也可以手动执行 Daily Report -> Run workflow -> Run workflow，以检验工作是否正常。
+![](https://s2.loli.net/2022/01/23/yDXKoqbBnO6Cfkh.png)
+<p align="center">Fork 仓库</p>
+
+![](https://s2.loli.net/2022/01/23/WpxD5EqV27CSvg6.png)
+<p align="center">添加 Secrets</p>
+
+![](https://s2.loli.net/2022/01/23/iElk6FRYmoQ4PCt.png)
+<p align="center">填写 Name 与 Value</p>
+
+如果有多个 Cookie，请用 `#` 隔开。
+
+仓库的工作流默认关闭，请手动打开。现在，工作流已经能够为您自动上报了。
+
+如果您想检验工作流是否正常运行，您也可以如下图所示，手动运行并等待结果。
+
+![](https://s2.loli.net/2022/01/23/tRMEIHArSUvJ452.png)
+<p align="center">手动运行工作流</p>
