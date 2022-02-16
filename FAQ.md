@@ -1,6 +1,6 @@
 ## 1. 我该怎么自定义上传的数据？
 
-[API 说明](https://github.com/mrcaidev/uestc-temperature/wiki/API-说明)详细阐述了各个站点的功能和上传数据的意义，您可以根据说明进行修改。
+本项目上报的所有数据都存放在 "src/sites.json" 下。[API 说明](https://github.com/mrcaidev/uestc-temperature/wiki/API-说明)详细阐述了各个站点的功能和上传数据的意义，您可以根据说明修改 JSON 文件。
 
 ## 2. 每隔几天就会报错：incorrect session id
 
