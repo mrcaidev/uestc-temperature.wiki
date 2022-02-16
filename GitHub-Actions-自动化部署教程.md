@@ -23,7 +23,7 @@
 ![](https://s2.loli.net/2022/01/23/tRMEIHArSUvJ452.png)
 <p align="center">手动运行工作流</p>
 
-## 须知
+## 备注
 
 1. `sessionId` 过期属于正常现象，请手动在 Secrets 中更新。本项目的合作者们已经作出了多次尝试，但仍未找到一劳永逸的解决办法。
 2. 如果您想要自定义上报的数据，请参考 [API 说明](https://github.com/mrcaidev/uestc-temperature/wiki/API-说明)。
