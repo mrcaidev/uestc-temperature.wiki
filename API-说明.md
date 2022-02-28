@@ -98,8 +98,6 @@
 {
     "healthCondition": "正常", // 本人健康状况。
     "todayMorningTemperature": "36.5°C~36.9°C", // 今日早晨体温。
-    "yesterdayEveningTemperature": "36.5°C~36.9°C", // 昨日夜间体温。
-    "yesterdayMiddayTemperature": "36.5°C~36.9°C", // 昨日中午体温。
     "location": "四川省成都市郫都区丹桂路", // 当前定位。
     "healthColor": "绿色", // 健康码颜色。
 }
